@@ -24,7 +24,7 @@ Entre desenvolvedores profissionais empregados nos Estados Unidos, aqueles que u
 * `schema.txt` e `survey.pdf`: Dicionário oficial das variáveis e questionário da pesquisa de 2025.
 
 ## Como Reexecutar a Análise
-1. Baixe o conjunto de dados público de 2025 em https://survey.stackoverflow.co/2025/ e salve o arquivo CSV principal na raiz deste repositório como `results.csv`.
+1. Baixe o conjunto de dados público de 2025 em https://survey.stackoverflow.co/2025/ e salve o arquivo CSV principal na raiz deste repositório como `results.txt`.
 2. Instale as dependências:
    ```bash
    pip install -r requirements.txt
